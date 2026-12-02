@@ -1,0 +1,6 @@
+dataset,n,dimensions,positive_rate_pct,n_positive
+corporate,2029,36,42.58,864
+compas,6172,14,45.51,2809
+taiwan,30000,23,22.12,6636
+credit_risk,32581,22,21.82,7108
+adult,48842,99,23.93,11687

@@ -1,0 +1,4 @@
+statistic,spearman_rho,p
+IGSI-D,-0.042,0.750581819008008
+max-IV (univariate),0.587,8.158339460085235e-07
+IV (logit score),0.933,1.9841325110648384e-27

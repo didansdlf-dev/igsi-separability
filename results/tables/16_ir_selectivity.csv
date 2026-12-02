@@ -1,0 +1,7 @@
+dataset,statistic,benign_resp,malign_resp
+spambase,IGSI,0.004,1.067
+spambase,KS,0.015,0.217
+spambase,AUC,0.002,0.679
+sms_spam,IGSI,0.002,1.073
+sms_spam,KS,0.004,0.425
+sms_spam,AUC,0.001,0.528

@@ -1,0 +1,6 @@
+dataset,KS_minus_IGSI_inflation,CI_above_zero
+credit_risk,"3.73 [3.12, 4.47]",yes
+taiwan,"3.49 [2.88, 4.22]",yes
+corporate,"1.32 [1.08, 1.59]",yes
+adult,"3.52 [2.88, 4.31]",yes
+compas,"1.11 [0.70, 1.59]",yes

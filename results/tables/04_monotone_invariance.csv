@@ -1,0 +1,13 @@
+dataset,statistic,max_rel_change
+credit_risk,IGSI-raw,0.1672
+credit_risk,IGSI-copula,0.0
+credit_risk,slicedW-raw,0.0612
+credit_risk,slicedW-copula,0.0
+credit_risk,KS-logit,0.0023
+credit_risk,AUC-logit,0.0051
+taiwan,IGSI-raw,0.1425
+taiwan,IGSI-copula,0.0
+taiwan,slicedW-raw,0.066
+taiwan,slicedW-copula,0.0
+taiwan,KS-logit,0.0476
+taiwan,AUC-logit,0.0179

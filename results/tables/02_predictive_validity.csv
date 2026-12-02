@@ -1,0 +1,4 @@
+statistic,spearman_rho,p_value
+IGSI-D,-0.042,0.750581819008008
+univariate-KS,0.206,0.11491241526054674
+max-IV,0.587,8.158339460085235e-07

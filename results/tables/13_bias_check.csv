@@ -1,0 +1,6 @@
+dataset,IGSI_infl,IGSI_bc_infl,KS_infl
+credit_risk,0.9,1.58,0.86
+taiwan,0.93,1.47,0.89
+corporate,2924249027.88,9708692787.16,0.93
+adult,0.75,1.16,0.65
+compas,0.64,0.87,0.81

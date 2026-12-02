@@ -1,0 +1,6 @@
+dataset,IGSI-D_std_inflation,KS_std_inflation,AUC_std_inflation
+credit_risk,0.47,4.36,4.68
+taiwan,0.61,4.19,4.79
+corporate,0.26,1.71,1.95
+adult,0.39,3.48,4.61
+compas,1.02,2.37,2.41

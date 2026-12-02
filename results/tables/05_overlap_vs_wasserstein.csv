@@ -1,0 +1,6 @@
+dataset,overlap_std_inflation,wasserstein_std_inflation
+credit_risk,0.75,1.39
+taiwan,0.95,1.76
+corporate,1.0,2.2
+adult,0.72,1.0
+compas,1.49,1.63
